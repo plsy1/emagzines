@@ -100,6 +100,7 @@ This file is generated automatically from GitHub Releases. Issues are sorted by 
 
 | Issue date | PDF | EPUB | Release |
 | --- | --- | --- | --- |
+| 2026-12-21 | [Download](https://github.com/plsy1/emagzines/releases/download/ny-20261221/20261221-The-New-Yorker-Magazine.pdf) | [Download](https://github.com/plsy1/emagzines/releases/download/ny-20261221/20261221-The-New-Yorker-Magazine.epub) | [View](https://github.com/plsy1/emagzines/releases/tag/ny-20261221) |
 | 2026-12-14 | [Download](https://github.com/plsy1/emagzines/releases/download/ny-20261214/20261214-The-New-Yorker-Magazine.pdf) | [Download](https://github.com/plsy1/emagzines/releases/download/ny-20261214/20261214-The-New-Yorker-Magazine.epub) | [View](https://github.com/plsy1/emagzines/releases/tag/ny-20261214) |
 | 2026-11-30 | [Download](https://github.com/plsy1/emagzines/releases/download/ny-20261130/20261130-The-New-Yorker-Magazine.pdf) | [Download](https://github.com/plsy1/emagzines/releases/download/ny-20261130/20261130-The-New-Yorker-Magazine.epub) | [View](https://github.com/plsy1/emagzines/releases/tag/ny-20261130) |
 | 2026-11-23 | [Download](https://github.com/plsy1/emagzines/releases/download/ny-20261123/20261123-The-New-Yorker-Magazine.pdf) | [Download](https://github.com/plsy1/emagzines/releases/download/ny-20261123/20261123-The-New-Yorker-Magazine.epub) | [View](https://github.com/plsy1/emagzines/releases/tag/ny-20261123) |
@@ -245,4 +246,4 @@ This file is generated automatically from GitHub Releases. Issues are sorted by 
 | 2024-12-09 | [Download](https://github.com/plsy1/emagzines/releases/download/tm-20241209/20241209-TIME-Magazine.pdf) | [Download](https://github.com/plsy1/emagzines/releases/download/tm-20241209/20241209-TIME-Magazine.epub) | [View](https://github.com/plsy1/emagzines/releases/tag/tm-20241209) |
 | 2024-11-25 | [Download](https://github.com/plsy1/emagzines/releases/download/tm-20241125/20241125-TIME-Magazine.pdf) | [Download](https://github.com/plsy1/emagzines/releases/download/tm-20241125/20241125-TIME-Magazine.epub) | [View](https://github.com/plsy1/emagzines/releases/tag/tm-20241125) |
 
-_Total issues: 228._
+_Total issues: 229._
